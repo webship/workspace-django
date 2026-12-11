@@ -1,0 +1,11 @@
+{
+  "--install --add-users --polls` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users --polls` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "\"` runs a manage.py command in it,": "\"` يشغّل فيه أمرًا من أوامر manage.py،",
+  "` says what the site is; `--run \"": "` يبيّن ماهية الموقع؛ و`--run \"",
+  "` sets up webship-js with the Django admin step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات إدارة Django؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-django-project.sh": "`bash cmd-django-project.sh",
+  "`bash cmd-tools-django-manage.sh": "`bash cmd-tools-django-manage.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "in a container like every other project: on DDEV (the default) a generic project, Python in the web image, the server as a daemon, PostgreSQL, its admin at https://": "في حاوية مثل أي مشروع آخر: على DDEV (الافتراضي) مشروع عام، وPython في صورة الويب، والخادم يعمل خدمةً خلفية، وPostgreSQL، ولوحة إدارته على https://",
+  "Django": "Django"
+}

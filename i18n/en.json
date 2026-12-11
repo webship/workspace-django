@@ -1,0 +1,10 @@
+[
+  "--install --add-users --polls` from a sites folder (dev, test, sandboxes, demos):",
+  "\"` runs a manage.py command in it,",
+  "` says what the site is; `--run \"",
+  "` sets up webship-js with the Django admin step pack; `--run` runs the suite.",
+  "`bash cmd-django-project.sh",
+  "`bash cmd-tools-django-manage.sh",
+  "`bash cmd-tools-testing.sh",
+  "in a container like every other project: on DDEV (the default) a generic project, Python in the web image, the server as a daemon, PostgreSQL, its admin at https://"
+]
