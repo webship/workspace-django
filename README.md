@@ -1,5 +1,9 @@
 # @webship.co/workspace-django
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-django) · [GitHub](https://github.com/webship/workspace-django) · [Issues](https://github.com/webship/workspace-django/issues) · [Releases](https://github.com/webship/workspace-django/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/django) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Django for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder that
 makes a real Django site in a container (a plain project made with `django-admin startproject`, with
 the polls app of the official tutorial on request), a manage.py tool for the sites it built, the
@@ -14,7 +18,7 @@ row's Users menu does not apply to a Django site: see [The default accounts](#th
 It is made from the reference platform plugin, `@webship.co/workspace-wordpress`, and runs its sites
 the way the django CMS plugin (`@webship.co/workspace-django-cms`) runs its own.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -23,6 +27,8 @@ bash core/scripts/plugins.sh --activate django --with-needs                     
 bash core/scripts/plugins.sh --install django                                       # commands, functions, args, AI items
 bash core/scripts/plugins.sh --configure django                                     # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require django --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -93,6 +99,18 @@ reference and changes only this, the way the django CMS plugin does:
 | Install | `wp core install` | `manage.py migrate`; with `--install` the workspace account is created as the superuser |
 | Accounts | WP-CLI | `scripts/django-site.py`, run with the site's Python |
 | Users menu of the row | Reads the project type | Does not apply (the type is `generic`): the manage.py tool's `--add-users`, or `cmd-tools-add-users.sh <name> django` |
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of Django (the build makes them with its own tools).
+
+| User | Role in Django | What they can do |
+| --- | --- | --- |
+| `administrator` | superuser | Everything |
+| `editor` | staff + group Editors | Add/change/delete/view app objects |
+| `viewer` | staff + group Viewers | View app objects |
+
+Roles as Django documents them: https://docs.djangoproject.com/en/stable/topics/auth/default/
 
 ## The commands
 
